@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Workers Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+  <header class="navbar">
+    <div class="logo">MyCompany</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="dropdown">
+  <a href="#"><span>Dropdown</span> <i class="arrow-down"></i></a>
+  
+  <ul class="dropdown-menu">
+    <li ><a href="trainers.html" > Trainers</a></li>
+    <li><a href="internship.html">Internship program</a></li>
+    <li><a href="hr.html">HR Login</a></li>
+    <li><a href="workers.html" class="active">Workers</a></li>
+  </ul>
+</li>
+        
+          
+        
+        
+      </ul>
+      
+    </nav>
+  </header>
+  <section class="content" style="background-image: url('images/download.jpg');">
+  
+  
+
+<div class="login-page">
+
+  <div class="login-box">
+    <h2>Workers Login</h2>
+    <form id="loginForm">
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      
+      <button type="submit">Login</button>
+    </form>
+  </div>
+  </div>
+</section>
+
+  
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <p>Login Successful!</p>
+      <button onclick="closePopup()">OK</button>
+    </div>
+  </div>
+
+  <script src="script1.js"></script>
+</body>
+
+</html>
